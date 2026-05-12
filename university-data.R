@@ -125,20 +125,83 @@ nrow(Number_PG_Students)
 
 # Q9 
 
-######### Pie Chart ########
+######### Bar Chart ########
 windows(20,20)
+
 
 Department_Count<-table(University_Student_Dataset$Department)
 
-# Percentage
-Department_Percent <- prop.table(Department_Count) * 100
+barplot(Department_Count,
+        main = "Students Distribution by Department",
+        xlab = "Department",
+        ylab = "Number of Students",
+        las = 3)
 
-labels <- paste(
-  names(Department_Count),
-  round(Department_Percent, 1),
-  "%"
+# Computer science has the highest number of students
+Highest_Student_Department <- names(which.max(Department_Count))
+Highest_Student_Department
+
+# Business department has the lowest number of students
+Lowest_Student_Department <- names(which.min(Department_Count))
+Lowest_Student_Department
+
+
+# Q10
+
+# Add university admissions dataset
+University_New_Admissions <- read.csv("University_New_Admissions.csv")
+View(University_New_Admissions)
+
+names(University_Student_Dataset)
+names(University_New_Admissions)
+
+#set new column names
+setnames(University_New_Admissions, 
+         old = c("Student_Name", "Admission_Date", "Programme_Level", "Attendance_Percentage", "Tuition_Fees", "Amount_Paid" ), 
+         new = c("Full_Name", "Date_of_Enrollment", "Programme", "Attendance", "Total_Fees", "Fees_Paid"))
+names(University_New_Admissions)
+
+# remove blood group
+University_New_Admissions <- subset(
+  University_New_Admissions,
+  select = -Blood_Group
+)
+names(University_New_Admissions)
+
+# Add city code of 8 
+University_New_Admissions$City_Code <- 8
+View(University_New_Admissions)
+
+# Add computer science as the department
+University_New_Admissions$Department <- "Computer Science"
+View(University_New_Admissions)
+
+# check the structure
+str(University_New_Admissions)
+
+# change the structure of date of enrolment to date
+University_New_Admissions$Date_of_Enrollment <- as.Date(
+  University_New_Admissions$Date_of_Enrollment,
+  format = "%d/%m/%Y"
 )
 
-pie(Department_Count,
-    labels = labels,
-    main = "Students Distribution by Department")
+# check the structure
+str(University_New_Admissions)
+
+attach(University_New_Admissions)
+University_New_Admissions$Balance_Fees <- Total_Fees - Fees_Paid
+View(University_New_Admissions)
+detach(University_New_Admissions)
+
+
+# Merge both datasets into one
+
+Univeristy_Merged <- rbind(
+  University_Student_Dataset,
+  University_New_Admissions
+)
+
+View(Univeristy_Merged)
+
+names(University_Student_Dataset)
+names(University_New_Admissions)
