@@ -1,0 +1,26 @@
+Student_ID,Student_Name,Admission_Date,Programme_Level,Attendance_Percentage,GPA,Scholarship_Status,Tuition_Fees,Amount_Paid,Blood_Group,Academic_Status
+S0151,Kirsten Harrison,23/01/2025,Postgraduate,70.7,3.68,No Scholarship,8000,4192,O+,Probation
+S0152,Donald Warren,14/01/2025,Undergraduate,65.4,3.12,Full Scholarship,10000,8980,B-,Good Standing
+S0153,Jeff Dean MD,23/01/2025,Postgraduate,62.8,2.63,Partial Scholarship,8000,5573,A-,Good Standing
+S0154,Kelsey Hull,06/02/2025,Undergraduate,91.6,2.04,Partial Scholarship,8000,7465,O-,Probation
+S0155,Christine Ray,20/03/2025,Postgraduate,80.9,2.97,Full Scholarship,11000,2602,AB-,Good Standing
+S0156,Joanne Murphy,22/04/2025,Postgraduate,80.8,2.84,Full Scholarship,11000,10400,A+,Good Standing
+S0157,Chloe Nguyen,18/06/2025,Postgraduate,66.8,2.67,Partial Scholarship,8000,5988,A-,Probation
+S0158,Mark Morales,05/01/2025,Undergraduate,83.4,3.66,Partial Scholarship,11000,7506,A+,Probation
+S0159,Johnny Barnes,17/05/2025,Undergraduate,85.6,3.98,Full Scholarship,9000,5323,B-,Probation
+S0160,William Love,18/05/2025,Postgraduate,75.1,2.92,No Scholarship,9000,3259,B+,Probation
+S0161,Lisa Jenkins,07/03/2025,Postgraduate,87.4,3.91,Full Scholarship,9000,2172,O+,Good Standing
+S0162,Christopher Flores,17/01/2025,Postgraduate,88.3,2.17,No Scholarship,8000,7059,O+,Good Standing
+S0163,Jason Washington,08/01/2025,Postgraduate,70.5,2.95,Full Scholarship,12000,8622,AB-,Probation
+S0164,Roger Wood,13/06/2025,Undergraduate,95.4,2.84,Full Scholarship,10000,2194,B+,Probation
+S0165,Robert Wilkins,21/01/2025,Undergraduate,90.3,2.77,Partial Scholarship,9000,8095,B+,Probation
+S0166,Melissa White,02/02/2025,Postgraduate,80.7,3.26,Full Scholarship,11000,8037,O+,Probation
+S0167,Bobby Reeves,27/04/2025,Undergraduate,74,3.74,Full Scholarship,8000,3114,O-,Probation
+S0168,Shari Williams,10/02/2025,Postgraduate,94.9,3.03,No Scholarship,11000,2462,AB-,Good Standing
+S0169,Alison Gomez,27/02/2025,Postgraduate,63.7,3.86,No Scholarship,12000,8045,B-,Probation
+S0170,Derrick Jones,12/01/2025,Undergraduate,98.2,3.01,No Scholarship,10000,5261,B-,Probation
+S0171,Samuel Chandler,22/01/2025,Postgraduate,63.3,3.11,No Scholarship,12000,5783,B+,Probation
+S0172,Leonard Flynn,08/01/2025,Postgraduate,88.6,3.66,Partial Scholarship,11000,8526,AB-,Probation
+S0173,Laura Cummings,09/05/2025,Undergraduate,84.4,2.01,Full Scholarship,9000,8884,O-,Probation
+S0174,Sarah Weaver,26/06/2025,Undergraduate,74.4,2.92,Full Scholarship,12000,4004,O+,Probation
+S0175,Kathryn Rocha,25/04/2025,Postgraduate,92.5,2.38,No Scholarship,10000,3774,O+,Good Standing

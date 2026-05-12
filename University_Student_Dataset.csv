@@ -1,0 +1,151 @@
+Student_ID,Student_Name,Admission_Date,Department,Programme_Level,Attendance_Percentage,GPA,Scholarship_Status,Tuition_Fees,Amount_Paid,City_Code,Hostel_Required,Blood_Group,Academic_Status,Emergency_Contact,Faculty_Assigned
+S0001,David Beck,18-07-2023,Business,Undergraduate,52.7,1.76,Full Scholarship,8000,3204,2,No,A+,Good Standing,(768)113-1900,Dr. Smith
+S0002,Anthony Palmer,31-10-2024,Healthcare,Undergraduate,75.9,3.29,Full Scholarship,9000,4905,7,Yes,O-,At Risk,521-094-4663x5499,Dr. Ahmed
+S0003,Ronald Gonzales,15-05-2024,Engineering,Postgraduate,53.6,3.89,Partial Scholarship,8000,4307,2,Yes,O+,Good Standing,(285)611-7797x195,Dr. Ahmed
+S0004,Frank Kelly,26-06-2023,Computer Science,Postgraduate,74.5,3.93,Partial Scholarship,10000,7945,2,No,AB-,At Risk,828-170-4548x621,Prof. Johnson
+S0005,Omar Silva,12-04-2023,Engineering,Undergraduate,92.0,3.67,Partial Scholarship,8000,3375,5,No,AB-,Good Standing,+1-081-179-7299x793,Dr. Ahmed
+S0006,Richard Barber,01-07-2023,Data Analytics,Undergraduate,78.5,1.93,Full Scholarship,10000,4716,4,Yes,O-,Probation,992-611-3388,Dr. Ahmed
+S0007,Dustin Austin,27-10-2023,Computer Science,Undergraduate,90.2,3.51,Partial Scholarship,12000,6598,5,Yes,B-,At Risk,2122954126,Dr. Patel
+S0008,Jennifer Carpenter,19-10-2024,Mathematics,Postgraduate,52.9,1.85,Full Scholarship,10000,4741,5,No,O+,Probation,308-785-3664,Prof. Johnson
+S0009,Charlotte Hernandez,07-10-2024,Computer Science,Undergraduate,92.4,1.88,No Scholarship,9000,7174,7,Yes,O+,Probation,211-097-7288,Prof. Lee
+S0010,Jason Scott,30-05-2023,Healthcare,Undergraduate,82.4,1.79,Full Scholarship,11000,7334,5,No,A-,Probation,001-628-772-8174x1033,Dr. Murphy
+S0011,Erin Blake,07-01-2022,Data Analytics,Postgraduate,98.5,3.4,Full Scholarship,9000,6716,2,No,B-,Good Standing,047-947-1578x08910,Dr. Ahmed
+S0012,Caleb Butler,22-12-2024,Computer Science,Postgraduate,71.9,1.78,Partial Scholarship,9000,7418,5,Yes,A+,Good Standing,+1-049-318-2528,Prof. Lee
+S0013,Gary Mcdowell,22-09-2024,Computer Science,Undergraduate,52.1,2.69,Full Scholarship,8000,3701,3,No,O+,Good Standing,+1-455-314-5730x259,Prof. Lee
+S0014,Grant Perez,01-10-2023,Mathematics,Postgraduate,69.1,2.79,No Scholarship,9000,8840,4,Yes,A-,Probation,090-990-4259,Dr. Smith
+S0015,David Harris,28-03-2023,Computer Science,Undergraduate,83.9,1.65,No Scholarship,12000,6770,1,No,A-,At Risk,+1-100-420-5137x048,Prof. Johnson
+S0016,Charles Sanders,21-09-2024,Business,Undergraduate,84.8,3.71,Full Scholarship,10000,8480,8,Yes,O-,Probation,565.905.4033,Prof. Johnson
+S0017,Sara Castillo,01-06-2024,Engineering,Postgraduate,67.6,3.66,No Scholarship,8000,3794,2,Yes,O+,At Risk,(661)330-7287,Dr. Ahmed
+S0018,Jodi Lopez,28-01-2023,Business,Postgraduate,52.7,1.96,Partial Scholarship,8000,5036,4,Yes,O-,At Risk,488.119.8397x1197,Dr. Smith
+S0019,Elizabeth Thompson,31-01-2022,Computer Science,Undergraduate,54.1,2.71,No Scholarship,8000,7428,7,Yes,B+,Probation,001-906-015-5782,Dr. Smith
+S0020,James Peterson,20-07-2024,Engineering,Postgraduate,83.3,3.33,Full Scholarship,11000,5172,8,Yes,B-,Probation,(944)187-4285,Prof. Johnson
+S0021,Megan Russell,15-01-2025,Computer Science,Postgraduate,48.1,2.96,Full Scholarship,8000,7744,3,Yes,A-,Good Standing,+1-995-427-6160,Dr. Smith
+S0022,Susan Hodge,27-04-2023,Mathematics,Undergraduate,96.8,2.92,Full Scholarship,12000,4113,1,Yes,O+,At Risk,2751830137,Prof. Lee
+S0023,Alicia Russell,10-10-2023,Engineering,Undergraduate,81.8,2.29,Partial Scholarship,12000,11565,7,Yes,AB+,Probation,001-827-737-5003x5603,Dr. Ahmed
+S0024,Angela Werner,27-07-2024,Healthcare,Undergraduate,49.0,2.03,Partial Scholarship,8000,3076,3,No,A-,Good Standing,+1-710-076-4331x6903,Dr. Ahmed
+S0025,Stephen Garner,16-06-2024,Healthcare,Postgraduate,78.6,3.97,Full Scholarship,10000,4292,1,No,A-,Good Standing,396.930.6456x97491,Dr. Ahmed
+S0026,Matthew Sanders,07-02-2025,Business,Postgraduate,60.5,2.03,Partial Scholarship,8000,3876,4,No,O-,Probation,582.923.0080,Dr. Smith
+S0027,Russell Hawkins,21-07-2023,Computer Science,Undergraduate,63.3,1.83,Partial Scholarship,8000,6469,3,No,O+,At Risk,(846)917-6489x75928,Dr. Smith
+S0028,David Harris,02-11-2022,Healthcare,Undergraduate,90.9,2.96,No Scholarship,8000,3616,7,Yes,A+,Probation,001-139-099-5244x15064,Dr. Ahmed
+S0029,Hailey Nelson,07-03-2023,Data Analytics,Undergraduate,81.7,2.38,Full Scholarship,8000,5931,7,Yes,B-,Good Standing,+1-642-901-7652,Prof. Johnson
+S0030,Lisa White,03-01-2023,Data Analytics,Postgraduate,88.0,2.53,Full Scholarship,11000,3203,4,No,B+,At Risk,001-464-206-8794x7920,Dr. Smith
+S0031,Terry Freeman,21-03-2022,Mathematics,Undergraduate,56.0,3.8,Partial Scholarship,11000,10144,5,Yes,B-,Good Standing,155-873-3109,Dr. Patel
+S0032,Nicole Smith,04-11-2023,Engineering,Undergraduate,98.2,2.2,Full Scholarship,9000,6264,7,No,A+,Good Standing,6564978080,Dr. Ahmed
+S0033,Shawna Williams,28-06-2023,Computer Science,Undergraduate,77.8,2.36,Partial Scholarship,9000,7756,7,Yes,O+,At Risk,001-422-839-5774x1075,Prof. Johnson
+S0034,Nicole Salazar,12-06-2024,Computer Science,Undergraduate,65.0,1.67,Full Scholarship,10000,3363,6,No,A-,At Risk,228-446-0229x29003,Dr. Ahmed
+S0035,Melissa Wood,16-04-2024,Engineering,Postgraduate,83.3,2.89,No Scholarship,12000,8067,7,No,B+,At Risk,+1-908-841-8979x010,Prof. Lee
+S0036,Miss Carmen Fowler DVM,27-01-2025,Computer Science,Postgraduate,60.8,2.57,Full Scholarship,10000,6326,6,No,O-,Probation,(455)666-4694x6527,Dr. Patel
+S0037,Joseph Coleman,27-08-2024,Data Analytics,Undergraduate,81.2,2.21,Full Scholarship,9000,7187,6,Yes,B-,At Risk,0995223882,Dr. Ahmed
+S0038,Dr. Jaime Curry,29-10-2022,Computer Science,Undergraduate,58.5,2.69,No Scholarship,9000,4631,8,No,B-,At Risk,119-542-9595,Dr. Patel
+S0039,Kimberly Jackson,29-03-2024,Business,Undergraduate,81.1,1.51,No Scholarship,11000,7049,7,Yes,B+,At Risk,001-805-357-9970,Prof. Lee
+S0040,Ryan Hunter,15-02-2025,Business,Undergraduate,70.1,3.5,Full Scholarship,11000,3411,6,No,O+,At Risk,(637)564-3502,Dr. Murphy
+S0041,Joyce Lawson,10-07-2024,Engineering,Undergraduate,91.2,2.19,Full Scholarship,9000,6888,8,Yes,AB+,Probation,597.407.6487x67877,Dr. Smith
+S0042,Douglas Grant,11-07-2023,Engineering,Postgraduate,94.1,1.7,No Scholarship,10000,4920,4,No,B+,At Risk,(229)856-6258,Prof. Johnson
+S0043,Selena Reilly,14-04-2024,Engineering,Postgraduate,67.9,2.02,Partial Scholarship,8000,6398,7,Yes,O+,Probation,425.412.9067x79293,Dr. Smith
+S0044,John Jackson,09-03-2024,Mathematics,Undergraduate,71.9,2.18,Partial Scholarship,10000,5446,1,No,AB-,At Risk,(330)394-4185,Dr. Patel
+S0045,Christopher Daugherty,05-12-2022,Mathematics,Undergraduate,98.9,2.84,Partial Scholarship,11000,8932,1,Yes,O+,Good Standing,+1-347-425-7735,Dr. Murphy
+S0046,Jacqueline Diaz,17-06-2023,Mathematics,Postgraduate,56.6,2.32,Partial Scholarship,9000,3411,5,No,AB+,Good Standing,+1-928-084-0308x177,Dr. Murphy
+S0047,Phillip Porter,17-04-2022,Engineering,Undergraduate,80.8,3.45,Full Scholarship,8000,7418,1,Yes,B-,Good Standing,312-976-1673x5291,Dr. Smith
+S0048,James Benitez,04-05-2023,Business,Postgraduate,81.8,2.91,No Scholarship,12000,5496,8,No,AB-,Good Standing,829.790.5690x374,Prof. Lee
+S0049,Christopher Roberts,02-12-2022,Engineering,Undergraduate,76.8,3.82,Full Scholarship,12000,4876,7,No,B-,Good Standing,(356)007-3168x6689,Prof. Lee
+S0050,Bonnie Hughes,10-09-2023,Data Analytics,Undergraduate,88.8,2.91,No Scholarship,9000,3834,6,No,AB-,Good Standing,001-139-651-7962x96706,Prof. Lee
+S0051,Daniel Ramos,10-05-2024,Mathematics,Undergraduate,68.8,2.41,Partial Scholarship,10000,3103,3,No,B+,At Risk,001-721-532-4702x6742,Prof. Lee
+S0052,Jessica Boyd,07-01-2025,Mathematics,Postgraduate,69.0,3.33,Partial Scholarship,10000,8045,6,Yes,A-,Probation,001-544-596-3726x46536,Dr. Murphy
+S0053,Nicole Brown,13-03-2025,Healthcare,Postgraduate,63.5,2.74,Partial Scholarship,9000,6806,3,No,B-,Probation,770-353-5710x7524,Dr. Ahmed
+S0054,Tim Lewis,20-07-2023,Healthcare,Undergraduate,73.4,1.98,No Scholarship,10000,5290,7,No,B-,At Risk,216.781.1000x160,Dr. Murphy
+S0055,Jessica Garrett,05-02-2022,Computer Science,Postgraduate,57.2,3.23,Partial Scholarship,11000,6671,6,No,AB-,Probation,001-849-357-7377x823,Dr. Patel
+S0056,James Thornton,22-12-2023,Data Analytics,Postgraduate,59.9,2.13,No Scholarship,12000,8419,4,No,A-,At Risk,931-085-8385x05130,Prof. Lee
+S0057,Penny Rodgers,20-03-2023,Data Analytics,Postgraduate,60.2,2.97,Full Scholarship,9000,4569,5,Yes,B-,Probation,985-129-8422x3537,Prof. Johnson
+S0058,Kirk Rosario,12-09-2023,Computer Science,Undergraduate,60.1,3.94,Full Scholarship,10000,4469,5,Yes,O-,Good Standing,001-892-410-5587x99511,Dr. Smith
+S0059,Donna Bailey,19-08-2024,Mathematics,Postgraduate,63.7,3.91,Partial Scholarship,12000,7658,8,Yes,A-,Probation,8372597267,Dr. Murphy
+S0060,Kristy Lee,20-04-2022,Business,Undergraduate,89.6,3.87,No Scholarship,8000,7726,4,Yes,O+,At Risk,001-180-461-6906,Prof. Lee
+S0061,Bill Rodriguez,06-12-2024,Mathematics,Postgraduate,95.0,2.24,Full Scholarship,12000,6697,7,No,A+,At Risk,773-682-4790x39610,Dr. Patel
+S0062,Jennifer Townsend,09-03-2023,Engineering,Undergraduate,53.6,1.93,No Scholarship,8000,4702,3,Yes,O+,Probation,1095100158,Dr. Patel
+S0063,Jill Casey,20-08-2023,Computer Science,Undergraduate,60.8,2.21,Partial Scholarship,12000,10699,2,Yes,AB+,At Risk,(595)101-8558x5455,Prof. Lee
+S0064,Linda Mccarty,24-08-2022,Healthcare,Undergraduate,80.6,3.77,No Scholarship,9000,6482,2,Yes,B+,Probation,001-197-743-3789,Prof. Lee
+S0065,Cynthia Martin,18-06-2024,Computer Science,Postgraduate,82.9,3.25,Partial Scholarship,12000,7728,8,No,A-,At Risk,(760)249-0458x42135,Dr. Smith
+S0066,Sandra Carter,23-10-2023,Healthcare,Postgraduate,46.4,2.07,Full Scholarship,11000,9017,1,No,A+,Good Standing,(436)201-4009x88899,Dr. Murphy
+S0067,Sarah Smith,24-07-2023,Business,Postgraduate,79.9,2.73,No Scholarship,12000,10245,8,No,O+,Probation,(800)499-6221x319,Dr. Ahmed
+S0068,Michelle Calderon,07-11-2023,Mathematics,Postgraduate,60.9,3.86,Full Scholarship,8000,4317,1,No,A-,Probation,353.764.7155x5186,Dr. Ahmed
+S0069,Madison Walker,07-04-2024,Healthcare,Undergraduate,81.2,2.86,Partial Scholarship,10000,3949,1,Yes,AB-,At Risk,+1-008-963-2700x80710,Dr. Murphy
+S0070,John Mejia,16-04-2022,Business,Postgraduate,75.2,3.82,Partial Scholarship,11000,9225,8,Yes,A+,At Risk,+1-273-210-0232x91238,Prof. Lee
+S0071,Kimberly Mcintyre,21-11-2022,Engineering,Undergraduate,75.4,1.73,No Scholarship,9000,8814,8,Yes,B+,Probation,011.374.5732x3396,Dr. Patel
+S0072,Jennifer Walker,14-07-2023,Mathematics,Postgraduate,98.9,2.11,Full Scholarship,10000,7168,3,No,B-,At Risk,821.059.4486,Prof. Lee
+S0073,Steven Patel,20-07-2023,Mathematics,Postgraduate,96.4,2.77,No Scholarship,9000,3571,5,No,O-,Good Standing,872-618-4856x74453,Dr. Murphy
+S0074,Andrea Smith,08-12-2023,Engineering,Postgraduate,70.0,2.3,No Scholarship,12000,10935,4,No,B-,Probation,(611)173-8555x895,Dr. Smith
+S0075,John Stone,26-08-2024,Data Analytics,Postgraduate,66.2,3.16,Full Scholarship,10000,9100,3,No,A+,Good Standing,001-610-132-7262x0153,Prof. Lee
+S0076,David Hall,25-07-2022,Mathematics,Undergraduate,73.9,2.64,Full Scholarship,12000,8439,3,No,B+,Good Standing,+1-494-370-8899x32595,Dr. Murphy
+S0077,Megan Bernard,25-03-2024,Data Analytics,Undergraduate,91.8,3.63,Full Scholarship,10000,5773,7,No,O-,At Risk,908.665.7763,Dr. Smith
+S0078,Tracy Wright,26-04-2023,Data Analytics,Postgraduate,99.9,3.37,Partial Scholarship,12000,4121,2,Yes,O-,Good Standing,1099342827,Dr. Patel
+S0079,Joshua Miller,05-04-2022,Engineering,Undergraduate,61.1,2.44,No Scholarship,10000,3237,4,No,B+,Good Standing,001-126-574-1174,Prof. Johnson
+S0080,Angela Nash,23-02-2024,Healthcare,Undergraduate,72.4,2.96,No Scholarship,8000,7992,8,No,O-,Probation,707-429-6506x32050,Dr. Patel
+S0081,Ryan Foster,13-08-2023,Data Analytics,Undergraduate,49.1,3.86,Full Scholarship,8000,6811,5,No,AB+,Probation,895-855-5275x398,Dr. Ahmed
+S0082,Judy Hammond,16-09-2024,Computer Science,Undergraduate,66.0,2.4,Partial Scholarship,9000,6151,5,Yes,O+,Probation,570-615-1530x731,Dr. Smith
+S0083,Brittany Scott,14-10-2024,Engineering,Undergraduate,78.4,2.38,Full Scholarship,12000,3803,4,No,B+,At Risk,483.320.1734x9520,Dr. Smith
+S0084,Joseph Hamilton,21-06-2024,Computer Science,Postgraduate,85.3,1.73,Partial Scholarship,8000,5530,6,No,B+,Good Standing,941-898-9511,Prof. Johnson
+S0085,Elizabeth Scott,23-12-2024,Healthcare,Postgraduate,90.7,2.14,Partial Scholarship,12000,8994,5,No,A-,Probation,362.026.8876x8326,Dr. Smith
+S0086,Joshua Sanchez,24-03-2024,Healthcare,Postgraduate,50.0,2.49,Partial Scholarship,9000,4848,2,No,AB-,At Risk,375-134-9192,Dr. Patel
+S0087,Jessica Barajas,20-02-2024,Data Analytics,Postgraduate,51.0,2.08,No Scholarship,10000,7788,6,Yes,A-,At Risk,(753)826-1513,Dr. Murphy
+S0088,Sherry Powell,16-04-2024,Computer Science,Undergraduate,47.5,1.59,Partial Scholarship,10000,8318,2,Yes,B-,At Risk,884-293-0828,Prof. Johnson
+S0089,Matthew Flores,30-01-2024,Data Analytics,Postgraduate,77.3,3.32,Partial Scholarship,11000,6716,2,No,O+,Probation,593.132.5256,Dr. Smith
+S0090,Meagan Knight,27-06-2024,Mathematics,Undergraduate,92.0,1.75,Full Scholarship,10000,4779,6,No,A+,Probation,001-635-513-8962x004,Dr. Ahmed
+S0091,Sarah Becker,20-07-2024,Computer Science,Undergraduate,80.3,2.99,No Scholarship,9000,4000,1,No,B-,Good Standing,+1-350-780-6460x49130,Prof. Lee
+S0092,Tiffany Salazar,09-02-2025,Business,Undergraduate,89.7,2.08,No Scholarship,9000,3562,1,No,B+,Good Standing,635-798-4817,Prof. Lee
+S0093,Brad Santiago,24-12-2022,Computer Science,Undergraduate,52.2,2.4,No Scholarship,10000,9541,6,Yes,B+,Probation,362-443-0261,Dr. Smith
+S0094,Sophia White,13-12-2024,Computer Science,Undergraduate,71.2,3.45,Full Scholarship,9000,6448,2,No,B-,At Risk,(254)385-1910x3632,Dr. Smith
+S0095,Margaret Miller,27-07-2024,Data Analytics,Undergraduate,48.3,2.7,Partial Scholarship,12000,7941,7,Yes,O-,At Risk,+1-325-993-8776x7907,Dr. Murphy
+S0096,Amanda Davis,22-10-2023,Healthcare,Undergraduate,48.6,2.19,Full Scholarship,8000,3661,6,No,AB+,Probation,553-392-3163,Prof. Lee
+S0097,Alan Valentine,23-07-2022,Data Analytics,Undergraduate,91.9,3.13,Full Scholarship,12000,10048,4,No,O-,Good Standing,211-165-7157x85968,Dr. Murphy
+S0098,Bianca Reynolds,17-07-2024,Mathematics,Postgraduate,85.1,2.28,Partial Scholarship,10000,9778,5,No,B+,At Risk,+1-258-521-0212x1234,Dr. Murphy
+S0099,Shannon Barber MD,24-06-2022,Computer Science,Postgraduate,50.3,3.35,No Scholarship,8000,3747,1,No,A-,Probation,824.916.8089x8147,Dr. Ahmed
+S0100,Michael Elliott,16-04-2022,Engineering,Postgraduate,64.3,2.94,No Scholarship,11000,10111,3,No,B-,Good Standing,(742)467-2617x70021,Dr. Ahmed
+S0101,Anthony Clark DVM,24-08-2022,Engineering,Undergraduate,89.4,3.61,Full Scholarship,12000,9022,1,No,A+,Good Standing,+1-973-415-9573x8983,Dr. Ahmed
+S0102,Mary Wall,20-12-2023,Computer Science,Undergraduate,92.8,2.92,Partial Scholarship,10000,5783,2,Yes,A+,Good Standing,+1-437-683-5555x24671,Dr. Patel
+S0103,Brandon Leonard,10-02-2024,Mathematics,Postgraduate,63.7,2.43,Full Scholarship,12000,6524,6,Yes,A+,Good Standing,+1-295-305-5370,Prof. Johnson
+S0104,Ryan Boone,17-06-2022,Engineering,Postgraduate,81.4,2.71,Partial Scholarship,12000,3815,7,No,B-,At Risk,205-353-7867,Dr. Smith
+S0105,Edward Jensen,16-08-2022,Engineering,Postgraduate,74.0,2.27,No Scholarship,10000,6521,7,Yes,A+,Good Standing,427.145.2165x25592,Dr. Ahmed
+S0106,Sarah Flowers,08-06-2023,Engineering,Postgraduate,51.6,2.74,Partial Scholarship,9000,4124,3,Yes,O+,At Risk,(997)679-8925,Dr. Patel
+S0107,Mrs. Ashley Mendoza,18-02-2025,Data Analytics,Postgraduate,49.0,3.65,No Scholarship,9000,7098,7,Yes,O-,Good Standing,511.360.5326x60058,Dr. Ahmed
+S0108,Thomas Martinez,20-03-2025,Mathematics,Postgraduate,60.9,2.51,Partial Scholarship,12000,10033,3,No,AB-,Good Standing,215.023.8538,Dr. Murphy
+S0109,Dan Richardson,11-06-2024,Healthcare,Postgraduate,73.8,2.49,Partial Scholarship,8000,4993,6,Yes,AB-,Good Standing,684-241-4629x9765,Dr. Smith
+S0110,James Jones,22-12-2024,Healthcare,Undergraduate,94.8,2.37,Full Scholarship,12000,4868,3,Yes,A-,Good Standing,001-120-393-4085x580,Dr. Ahmed
+S0111,Keith Brown,10-11-2022,Data Analytics,Undergraduate,54.7,3.43,Partial Scholarship,9000,4421,8,No,AB-,At Risk,185-317-0199x389,Dr. Ahmed
+S0112,Richard Simpson,20-05-2022,Mathematics,Postgraduate,79.7,3.49,Full Scholarship,9000,6602,1,No,A-,Probation,+1-115-555-6772x54723,Dr. Murphy
+S0113,Kari Anderson,27-04-2022,Engineering,Postgraduate,49.2,3.66,No Scholarship,11000,3308,7,No,A+,Probation,682-716-9364,Prof. Lee
+S0114,Collin Cunningham,01-09-2024,Healthcare,Undergraduate,97.7,2.63,Partial Scholarship,9000,5633,2,Yes,A+,Good Standing,4255079209,Dr. Patel
+S0115,Renee Cooper,09-12-2024,Healthcare,Undergraduate,65.0,3.79,Partial Scholarship,11000,6599,7,No,A+,At Risk,001-487-751-0574x7557,Dr. Patel
+S0116,Eric Rodriguez,07-11-2023,Computer Science,Postgraduate,60.6,3.31,Full Scholarship,10000,3539,3,No,A-,At Risk,(323)580-5061,Dr. Patel
+S0117,Veronica Lin,28-09-2023,Data Analytics,Postgraduate,52.1,3.27,No Scholarship,9000,5865,5,No,AB-,Good Standing,549.048.6025,Dr. Patel
+S0118,Anthony Carrillo,17-05-2024,Healthcare,Postgraduate,46.0,2.27,No Scholarship,12000,4531,6,No,B-,Good Standing,001-125-382-4821x8397,Prof. Johnson
+S0119,Kimberly Ashley,29-08-2023,Computer Science,Undergraduate,81.4,3.69,Full Scholarship,9000,3632,3,No,B+,Good Standing,185-030-8345,Prof. Johnson
+S0120,Ashley Obrien,15-06-2024,Computer Science,Postgraduate,65.0,3.3,Partial Scholarship,12000,5712,5,No,B-,At Risk,929-847-4987x819,Prof. Johnson
+S0121,Jasmine Wright,18-08-2024,Business,Postgraduate,82.3,2.93,Partial Scholarship,10000,9624,8,No,O+,At Risk,+1-201-394-1836,Prof. Lee
+S0122,Michael Phelps,28-11-2022,Business,Undergraduate,93.0,1.63,Partial Scholarship,11000,10915,6,Yes,A-,Probation,611-943-8246,Dr. Smith
+S0123,Dr. Tara Durham,09-07-2024,Healthcare,Undergraduate,90.7,1.73,No Scholarship,9000,5234,8,No,A+,Probation,+1-281-318-9350x482,Dr. Smith
+S0124,Jordan Jackson,05-02-2024,Business,Postgraduate,99.7,2.44,No Scholarship,11000,7112,6,Yes,AB-,Good Standing,+1-575-376-3463x2625,Prof. Johnson
+S0125,Michael Butler,25-08-2024,Data Analytics,Undergraduate,86.7,2.67,Full Scholarship,8000,5350,1,Yes,A+,Probation,001-253-101-3125x38355,Prof. Johnson
+S0126,Michelle Robinson,16-12-2024,Mathematics,Undergraduate,87.7,2.09,No Scholarship,9000,7495,1,Yes,O+,At Risk,819-598-6424x614,Prof. Lee
+S0127,Heather Navarro,16-08-2022,Mathematics,Undergraduate,79.8,2.94,Full Scholarship,11000,3514,3,No,O+,Good Standing,001-610-054-1967x431,Prof. Lee
+S0128,Michele Jones,14-03-2025,Mathematics,Undergraduate,81.5,1.71,Partial Scholarship,10000,4970,2,Yes,O+,Probation,001-386-995-1232x668,Dr. Smith
+S0129,Beth Rios,04-06-2023,Data Analytics,Undergraduate,64.6,1.67,No Scholarship,11000,6058,2,No,B+,Good Standing,(144)169-9655x588,Dr. Ahmed
+S0130,John Patel,25-12-2022,Data Analytics,Postgraduate,98.9,2.7,No Scholarship,12000,8546,3,Yes,O-,Good Standing,286.340.8332x832,Dr. Ahmed
+S0131,Zachary Martin,13-02-2023,Computer Science,Postgraduate,96.3,2.79,Full Scholarship,9000,3358,8,No,A+,At Risk,001-790-357-1137x44196,Prof. Johnson
+S0132,Hannah Olsen,08-04-2022,Data Analytics,Postgraduate,60.0,3.5,Partial Scholarship,10000,5924,7,No,O+,Probation,238-209-6597x644,Prof. Johnson
+S0133,Diana Lane,15-10-2024,Engineering,Postgraduate,89.1,3.32,No Scholarship,11000,8669,7,Yes,AB+,Probation,584.865.8847,Dr. Smith
+S0134,Michele Larson,29-08-2023,Engineering,Postgraduate,78.1,2.57,Full Scholarship,8000,5686,8,No,O-,Good Standing,(866)121-0109,Dr. Patel
+S0135,Christian Parks,09-06-2024,Engineering,Undergraduate,49.1,3.09,Partial Scholarship,10000,8036,3,Yes,B+,At Risk,001-768-191-6762,Dr. Patel
+S0136,Mark Brown,16-09-2022,Computer Science,Undergraduate,87.8,2.42,Partial Scholarship,11000,3285,1,Yes,O-,Probation,145.913.8642x63047,Dr. Ahmed
+S0137,Monique Miller,07-06-2022,Healthcare,Undergraduate,74.1,2.5,Full Scholarship,11000,9251,5,Yes,A-,Good Standing,+1-970-047-2040,Dr. Patel
+S0138,Bradley Duffy,26-11-2024,Mathematics,Undergraduate,59.4,2.15,Partial Scholarship,9000,7088,4,No,O-,Good Standing,+1-299-323-6359x360,Dr. Smith
+S0139,Richard Reilly,14-07-2024,Business,Postgraduate,99.8,3.53,Partial Scholarship,9000,3606,6,Yes,AB+,Probation,1583689020,Prof. Johnson
+S0140,John Smith,07-11-2024,Business,Undergraduate,99.2,3.48,No Scholarship,9000,5961,8,Yes,AB-,At Risk,115.679.5554x78607,Prof. Lee
+S0141,Carolyn Miller,03-02-2025,Business,Undergraduate,48.6,2.5,Full Scholarship,10000,6828,8,No,O+,At Risk,079.864.3677x0744,Dr. Smith
+S0142,Stephanie Smith,01-06-2022,Mathematics,Postgraduate,82.4,2.36,Full Scholarship,9000,5597,3,Yes,O+,At Risk,410.200.0467,Dr. Smith
+S0143,Timothy Wang,10-11-2022,Engineering,Undergraduate,53.9,3.84,No Scholarship,8000,7244,6,No,A-,Probation,047.273.0515x47127,Prof. Johnson
+S0144,Ms. Leah Rasmussen MD,14-09-2022,Data Analytics,Postgraduate,78.8,1.73,Full Scholarship,12000,7496,3,Yes,B+,At Risk,+1-053-604-0487x13331,Prof. Lee
+S0145,Sheryl Farrell,28-02-2025,Computer Science,Undergraduate,49.5,3.87,Full Scholarship,12000,8531,5,Yes,O+,At Risk,436-891-9930,Dr. Patel
+S0146,Julie Williams,22-01-2025,Engineering,Postgraduate,71.6,3.51,Full Scholarship,8000,7079,7,No,O-,Good Standing,(537)425-0432,Dr. Patel
+S0147,Aaron Nguyen,19-06-2024,Mathematics,Postgraduate,70.5,2.35,No Scholarship,8000,4294,6,No,AB-,Probation,001-986-060-5978x154,Prof. Johnson
+S0148,Tina Simmons,24-02-2025,Computer Science,Postgraduate,58.3,1.81,Partial Scholarship,10000,7218,4,Yes,A-,Good Standing,0330706428,Dr. Ahmed
+S0149,Danielle Monroe DDS,06-05-2024,Business,Undergraduate,89.7,3.83,Full Scholarship,11000,10079,6,Yes,B+,Probation,+1-536-834-0989x149,Prof. Lee
+S0150,Adrian Day,24-09-2023,Mathematics,Undergraduate,50.0,2.48,Partial Scholarship,11000,7085,4,Yes,AB-,Good Standing,077-131-5898x673,Dr. Smith
