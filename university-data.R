@@ -1,3 +1,38 @@
+########### Part 1 ################
+
+# Setting up the dataframe
+Dublin <- c(18.5,19.2,20.1,18.9,21.0,19.8,20.5,19.6,18.7,21.2,20.4,19.9)
+Berlin <- c(17.9,18.8,19.5,20.0,18.6,19.2,20.1,18.9,19.8,20.5,21.1,19.7)
+
+
+# Combine vectors into dataframe
+Distribution_Data <- data.frame(
+ Dublin,
+ Berlin
+)
+
+View(Distribution_Data)
+
+# check the summary for each column
+summary(Distribution_Data)
+
+
+library(ggplot2)
+windows(20,10)
+
+# arrange plots in 1 rows and 2 column
+par(mfrow = c(1, 2))
+boxplot(
+  Distribution_Data$Dublin,
+  main="Box plot for Dublin",
+  ylab="Processed Orders"
+)
+boxplot(
+  Distribution_Data$Berlin,
+  main="Box plot for Berlin",
+  ylab="Processed Orders"
+)
+
 
 ########### Part 2 ################
 
